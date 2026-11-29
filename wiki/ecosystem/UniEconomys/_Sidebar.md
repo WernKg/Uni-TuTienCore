@@ -1,5 +1,6 @@
 ### 📖 UniEconomys
 - [🏠 Trang chủ (Home)](Home.md)
+- [🎮 Cẩm nang Chi tiết (Gameplay)](Gameplay-Guide.md)
 - [⌨️ Lệnh & Quyền hạn](Commands-and-Permissions.md)
 - [⚙️ Cấu hình (Configuration)](Configuration.md)
 - [🔌 Placeholders & Tích hợp](Placeholders-and-Hooks.md)
@@ -8,7 +9,7 @@
 - [📚 Cổng Wiki Tổng (49 Plugin)](https://github.com/WernKg/Uni-TuTienCore/blob/main/wiki/Plugins-Wiki-Index.md)
 - [UniBroadcast](https://github.com/WernKg/Uni-TuTienCore/blob/main/wiki/ecosystem/UniBroadcast/Home.md)
 - [UniCommandLog](https://github.com/WernKg/UniCommandLog/blob/main/wiki/Home.md)
-- [UniEconomys](https://github.com/WernKg/Uni-TuTienCore/blob/main/wiki/ecosystem/UniEconomys/Home.md) **(đang xem)**
+- [UniEconomys](Home.md) **(đang xem)**
 - [UniFish](https://github.com/WernKg/Uni-TuTienCore/blob/main/wiki/ecosystem/UniFish/Home.md)
 - [UniGPS](https://github.com/WernKg/Uni-TuTienCore/blob/main/wiki/ecosystem/UniGPS/Home.md)
 - [UniRegen](https://github.com/WernKg/Uni-TuTienCore/blob/main/wiki/ecosystem/UniRegen/Home.md)

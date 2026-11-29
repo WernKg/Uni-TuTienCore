@@ -1,19 +1,11 @@
 # ⌨️ Lệnh & Quyền Hạn — UniTuTien-Augments
 
-← [Quay lại Trang chủ Wiki](Home.md) | [📚 Cổng Wiki 49 Plugin](https://github.com/WernKg/Uni-TuTienCore/blob/main/wiki/Plugins-Wiki-Index.md)
+← [Quay lại Trang chủ Wiki](Home.md) | [Cẩm nang Gameplay](Gameplay-Guide.md) | [📚 Cổng Wiki 49 Plugin](https://github.com/WernKg/Uni-TuTienCore/blob/main/wiki/Plugins-Wiki-Index.md)
 
+| Lệnh | Bí danh | Quyền | Mô tả |
+| :--- | :--- | :--- | :--- |
+| `/augments` | `/phuthach`, `/khamnap`, `/uniaugments`, `/uaugments` | `uniaugments.use` | Mở giao diện 3 lỗ khảm trang bị phụ |
+| `/augments reload` | — | `uniaugments.admin` | Tải lại cấu hình & slot |
 
-## Danh Sách Lệnh
-
-| Lệnh | Bí danh (Aliases) | Cú pháp (Usage) | Quyền yêu cầu | Mô tả |
-| :--- | :--- | :--- | :--- | :--- |
-| `/augments` | `/phuthach`, `/khamnap`, `/uniaugments`, `/uaugments` | `/augments` | `uniaugments.use` | Mở Lò Bảo Đỉnh Khảm Nạp Phù Thạch |
-
-## Danh Sách Quyền Hạn (Permissions)
-
-| Permission Node | Mặc định | Mô tả |
-| :--- | :---: | :--- |
-| `uniaugments.use` | `True` | Sử dụng lệnh /phuthach và mở GUI |
-| `uniaugments.admin` | `op` | Quyền admin (reload, give, clear, set) |
-| `uniaugments.slot.*` | `True` | Truy cập tất cả lỗ khảm đạo văn |
-| `uniaugments.bypass.death` | `False` | Không rơi phù thạch khi tử nạn |
+## Quyền Hạn
+- `uniaugments.use` (`True`), `uniaugments.slot.*` (`True`), `uniaugments.admin` (`op`), `uniaugments.bypass.death` (`False`).

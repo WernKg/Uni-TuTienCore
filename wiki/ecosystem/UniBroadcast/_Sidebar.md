@@ -1,12 +1,13 @@
 ### 📖 UniBroadcast
 - [🏠 Trang chủ (Home)](Home.md)
+- [🎮 Cẩm nang Chi tiết (Gameplay)](Gameplay-Guide.md)
 - [⌨️ Lệnh & Quyền hạn](Commands-and-Permissions.md)
 - [⚙️ Cấu hình (Configuration)](Configuration.md)
 - [🔌 Placeholders & Tích hợp](Placeholders-and-Hooks.md)
 
 ### 🌐 Hệ Sinh Thái Thánh Linh Tiên Vực
 - [📚 Cổng Wiki Tổng (49 Plugin)](https://github.com/WernKg/Uni-TuTienCore/blob/main/wiki/Plugins-Wiki-Index.md)
-- [UniBroadcast](https://github.com/WernKg/Uni-TuTienCore/blob/main/wiki/ecosystem/UniBroadcast/Home.md) **(đang xem)**
+- [UniBroadcast](Home.md) **(đang xem)**
 - [UniCommandLog](https://github.com/WernKg/UniCommandLog/blob/main/wiki/Home.md)
 - [UniEconomys](https://github.com/WernKg/Uni-TuTienCore/blob/main/wiki/ecosystem/UniEconomys/Home.md)
 - [UniFish](https://github.com/WernKg/Uni-TuTienCore/blob/main/wiki/ecosystem/UniFish/Home.md)

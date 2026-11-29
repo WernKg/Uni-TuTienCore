@@ -1,6 +1,6 @@
 # 🔌 Placeholders & Tích Hợp — UniTuTien-AbodeSect
 
-← [Quay lại Trang chủ Wiki](Home.md) | [📚 Cổng Wiki 49 Plugin](https://github.com/WernKg/Uni-TuTienCore/blob/main/wiki/Plugins-Wiki-Index.md)
+← [Quay lại Trang chủ Wiki](Home.md) | [🎮 Cẩm nang Gameplay](Gameplay-Guide.md) | [📚 Cổng Wiki 49 Plugin](https://github.com/WernKg/Uni-TuTienCore/blob/main/wiki/Plugins-Wiki-Index.md)
 
 ## Phụ Thuộc (Dependencies)
 

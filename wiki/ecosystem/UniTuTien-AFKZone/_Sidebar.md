@@ -1,5 +1,6 @@
 ### 📖 UniTuTien-AFKZone
 - [🏠 Trang chủ (Home)](Home.md)
+- [🎮 Cẩm nang Chi tiết (Gameplay)](Gameplay-Guide.md)
 - [⌨️ Lệnh & Quyền hạn](Commands-and-Permissions.md)
 - [⚙️ Cấu hình (Configuration)](Configuration.md)
 - [🔌 Placeholders & Tích hợp](Placeholders-and-Hooks.md)
@@ -12,7 +13,7 @@
 - [UniFish](https://github.com/WernKg/Uni-TuTienCore/blob/main/wiki/ecosystem/UniFish/Home.md)
 - [UniGPS](https://github.com/WernKg/Uni-TuTienCore/blob/main/wiki/ecosystem/UniGPS/Home.md)
 - [UniRegen](https://github.com/WernKg/Uni-TuTienCore/blob/main/wiki/ecosystem/UniRegen/Home.md)
-- [UniTuTien-AFKZone](https://github.com/WernKg/Uni-TuTienCore/blob/main/wiki/ecosystem/UniTuTien-AFKZone/Home.md) **(đang xem)**
+- [UniTuTien-AFKZone](Home.md) **(đang xem)**
 - [UniTuTien-AbodeSect](https://github.com/WernKg/Uni-TuTienCore/blob/main/wiki/ecosystem/UniTuTien-AbodeSect/Home.md)
 - [UniTuTien-Augments](https://github.com/WernKg/Uni-TuTienCore/blob/main/wiki/ecosystem/UniTuTien-Augments/Home.md)
 - [UniCodex](https://github.com/WernKg/UniCodex/blob/main/wiki/Home.md)

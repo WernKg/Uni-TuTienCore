@@ -1,11 +1,21 @@
-### 📖 Uni-TuTienCore
-- [🏠 Trang chủ (Home)](Home.md)
+### 📖 Uni-TuTienCore (Bách Khoa Tu Tiên)
+- [🏠 Trang chủ (Home)](Home.md) **(đang xem)**
+- [🌱 Hướng Dẫn Tân Thủ (A-Z)](01-Huong-Dan-Tan-Thu.md)
+- [⛰️ Hệ Thống 78 Cảnh Giới](02-He-Thong-Canh-Gioi.md)
+- [🧬 13 Chủng Tộc & 14 Huyết Mạch](03-Chung-Toc-va-Huyet-Mach.md)
+- [💪 18 Thể Chất & Tiến Hóa](04-The-Chat-va-Tien-Hoa.md)
+- [⚡ Thổ Nạp, Tôi Thể & Độ Kiếp](05-Tu-Luyen-Dot-Pha-va-Do-Kiep.md)
+- [☯️ 9 Đạo Lộ & 8 Đạo Văn](06-Dao-Lo-va-Dao-Van.md)
+- [⚔️ 76 Công Pháp, Võ Kỹ & Ngộ Đạo](07-Cong-Phap-Vo-Ky-va-Ngo-Dao.md)
+- [⚗️ Luyện Đan, Thần Hồn & Luyện Khí](08-Luyen-Dan-Than-Hon-va-Luyen-Khi.md)
+- [✨ Hào Quang, Thần Thức, Uy Áp & Bay](09-Hao-Quang-Than-Thuc-Uy-Ap-Phi-Hanh.md)
+- [🩹 Thương Thế, Trị Liệu & Vật Phẩm](10-Thuong-The-va-Vat-Pham.md)
 - [⌨️ Lệnh & Quyền hạn](Commands-and-Permissions.md)
 - [⚙️ Cấu hình (Configuration)](Configuration.md)
 - [🔌 Placeholders & Tích hợp](Placeholders-and-Hooks.md)
 
 ### 🌐 Hệ Sinh Thái Thánh Linh Tiên Vực
-- [📚 Cổng Wiki Tổng (49 Plugin)](https://github.com/WernKg/Uni-TuTienCore/blob/main/wiki/Plugins-Wiki-Index.md)
+- [📚 Cổng Wiki Tổng (49 Plugin)](Plugins-Wiki-Index.md)
 - [UniBroadcast](https://github.com/WernKg/Uni-TuTienCore/blob/main/wiki/ecosystem/UniBroadcast/Home.md)
 - [UniCommandLog](https://github.com/WernKg/UniCommandLog/blob/main/wiki/Home.md)
 - [UniEconomys](https://github.com/WernKg/Uni-TuTienCore/blob/main/wiki/ecosystem/UniEconomys/Home.md)
@@ -16,7 +26,7 @@
 - [UniTuTien-AbodeSect](https://github.com/WernKg/Uni-TuTienCore/blob/main/wiki/ecosystem/UniTuTien-AbodeSect/Home.md)
 - [UniTuTien-Augments](https://github.com/WernKg/Uni-TuTienCore/blob/main/wiki/ecosystem/UniTuTien-Augments/Home.md)
 - [UniCodex](https://github.com/WernKg/UniCodex/blob/main/wiki/Home.md)
-- [Uni-TuTienCore](https://github.com/WernKg/Uni-TuTienCore/blob/main/wiki/Home.md) **(đang xem)**
+- [Uni-TuTienCore](Home.md)
 - [UniGacha](https://github.com/WernKg/UniGacha/blob/main/wiki/Home.md)
 - [UniItemEvolution](https://github.com/WernKg/UniItemEvolution/blob/main/wiki/Home.md)
 - [UniMysteryBox](https://github.com/WernKg/UniMysteryBox/blob/main/wiki/Home.md)

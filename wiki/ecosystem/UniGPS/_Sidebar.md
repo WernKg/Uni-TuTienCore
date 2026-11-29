@@ -1,5 +1,6 @@
 ### 📖 UniGPS
 - [🏠 Trang chủ (Home)](Home.md)
+- [🎮 Cẩm nang Chi tiết (Gameplay)](Gameplay-Guide.md)
 - [⌨️ Lệnh & Quyền hạn](Commands-and-Permissions.md)
 - [⚙️ Cấu hình (Configuration)](Configuration.md)
 - [🔌 Placeholders & Tích hợp](Placeholders-and-Hooks.md)
@@ -10,7 +11,7 @@
 - [UniCommandLog](https://github.com/WernKg/UniCommandLog/blob/main/wiki/Home.md)
 - [UniEconomys](https://github.com/WernKg/Uni-TuTienCore/blob/main/wiki/ecosystem/UniEconomys/Home.md)
 - [UniFish](https://github.com/WernKg/Uni-TuTienCore/blob/main/wiki/ecosystem/UniFish/Home.md)
-- [UniGPS](https://github.com/WernKg/Uni-TuTienCore/blob/main/wiki/ecosystem/UniGPS/Home.md) **(đang xem)**
+- [UniGPS](Home.md) **(đang xem)**
 - [UniRegen](https://github.com/WernKg/Uni-TuTienCore/blob/main/wiki/ecosystem/UniRegen/Home.md)
 - [UniTuTien-AFKZone](https://github.com/WernKg/Uni-TuTienCore/blob/main/wiki/ecosystem/UniTuTien-AFKZone/Home.md)
 - [UniTuTien-AbodeSect](https://github.com/WernKg/Uni-TuTienCore/blob/main/wiki/ecosystem/UniTuTien-AbodeSect/Home.md)
